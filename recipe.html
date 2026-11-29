@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MeowPrint Official Support &amp; Recipe Stamp</title>
+  <style>
+  :root { color-scheme: light; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif;
+    background: #F5EFE6;
+    color: #26211E;
+    line-height: 1.72;
+    margin: 0;
+    padding: 32px 16px;
+  }
+  .card {
+    max-width: 780px;
+    margin: 0 auto;
+    background: #FDFBF7;
+    border: 2px solid #C69C53;
+    border-radius: 18px;
+    padding: 30px 28px;
+    box-shadow: 0 10px 28px rgba(38, 33, 30, 0.08);
+  }
+  h1 {
+    font-size: 24px;
+    margin: 6px 0 14px 0;
+    border-bottom: 2px dashed #C69C53;
+    padding-bottom: 12px;
+  }
+  h2 {
+    font-size: 17px;
+    margin-top: 24px;
+    margin-bottom: 8px;
+    color: #3A2E28;
+  }
+  p, li { font-size: 14.5px; }
+  .badge {
+    display: inline-block;
+    background: #26211E;
+    color: #F4DFA8;
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size: 11.5px;
+    font-weight: 800;
+    letter-spacing: 0.6px;
+    padding: 4px 11px;
+    border-radius: 999px;
+  }
+  .box {
+    background: #F5EFE6;
+    border: 1px solid #DACDBE;
+    border-radius: 12px;
+    padding: 15px 18px;
+    margin: 14px 0;
+    font-size: 14px;
+  }
+  .nav {
+    margin-top: 22px;
+    padding-top: 14px;
+    border-top: 1px dashed #DACDBE;
+    font-size: 13.5px;
+  }
+  .footer {
+    margin-top: 20px;
+    padding-top: 16px;
+    border-top: 1px solid #DACDBE;
+    font-size: 13px;
+    color: #5C514A;
+  }
+  a { color: #9F3B2E; font-weight: 700; text-decoration: underline; }
+  code {
+    background: #EAE0D2;
+    padding: 2px 6px;
+    border-radius: 5px;
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size: 13px;
+  }
+</style>
+</head>
+<body>
+  <div class="card">
+    <span class="badge">MEOWPRINT &bull; OFFICIAL SUPPORT &amp; RECIPE</span>
+    <h1>MeowPrint Analog Thermal Ticket Booth</h1>
+    <p>Official customer support and thermal paper-ink recipe page for <strong>MeowPrint</strong> by <strong>JG Soft</strong>.</p>
+
+    <div class="box">
+      <strong>Ticket Recipe Stamp Code:</strong> <code id="rCode">STANDARD</code><br>
+      <span>Open <strong>MeowPrint</strong> &rarr; tap the top-right <strong>QR Scanner</strong> icon to apply this thermal paper roll &amp; ink ribbon recipe directly to your booth.</span>
+    </div>
+
+    <h2>Customer Support &amp; Help Desk (고객지원)</h2>
+    <ul>
+      <li><strong>Purchase Restoration:</strong> Open MeowPrint &rarr; Settings &rarr; tap <em>Restore Purchases (구매 복원)</em> using the same Apple ID or Google Play account.</li>
+      <li><strong>Tele-Ticket Switchboard:</strong> Tap the bottom-left <em>TELE</em> button to view your 6-character Station Code and link directly with friends.</li>
+      <li><strong>Direct Email Support:</strong> <a href="mailto:jeonggiseong73@gmail.com">jeonggiseong73@gmail.com</a> (Response within 1&ndash;2 business days).</li>
+    </ul>
+
+    <div class="nav">
+  <a href="https://jeong-giseong.github.io/legal/meowprint/privacy">Privacy Policy</a> &nbsp;&bull;&nbsp;
+  <a href="https://jeong-giseong.github.io/legal/meowprint/terms">Terms of Use (EULA)</a> &nbsp;&bull;&nbsp;
+  <a href="https://jeong-giseong.github.io/legal/meowprint/delete">Account &amp; Data Deletion</a> &nbsp;&bull;&nbsp;
+  <a href="https://jeong-giseong.github.io/legal/meowprint/recipe">Support &amp; Recipe Stamp</a>
+</div>
+    <div class="footer">
+  <strong>Publisher / Operator (상호):</strong> JG Soft (제이지소프트)<br>
+  <strong>Representative (대표자):</strong> JEONG GISEONG (정기성) &nbsp;|&nbsp;
+  <strong>Business Registration No. (사업자등록번호):</strong> 564-77-00485<br>
+  <strong>Address (사업장 소재지):</strong> 103, 45 Yonggu-daero 1890beon-gil, Giheung-gu, Yongin-si, Gyeonggi-do, Republic of Korea (경기도 용인시 기흥구 용구대로1890번길 45(보라동))<br>
+  <strong>Support &amp; Privacy Contact:</strong> <a href="mailto:jeonggiseong73@gmail.com">jeonggiseong73@gmail.com</a>
+</div>
+  </div>
+  <script>
+    (function() {
+      var p = new URLSearchParams(window.location.search);
+      var r = (p.get('r') || '').replace(/[^A-Za-z0-9_-]/g, '');
+      if (r) {
+        document.getElementById('rCode').textContent = r;
+      }
+    })();
+  </script>
+</body>
+</html>
